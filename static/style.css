@@ -1,0 +1,27 @@
+body{
+    background-color: #f5f7fa;
+}
+
+.card{
+    border-radius: 12px;
+}
+
+h1{
+    font-weight: bold;
+}
+
+table{
+    background-color: white;
+}
+
+footer{
+    font-size: 14px;
+}
+
+.btn{
+    border-radius: 8px;
+}
+
+input{
+    border-radius: 8px !important;
+}
